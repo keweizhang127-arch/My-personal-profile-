@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kewei (Jacob) Zhang | Personal Website</title>
+
+<style>
+:root{
+    --primary:#0077B6;
+    --primary-dark:#005F91;
+    --light:#F5FAFD;
+    --text:#222;
+    --gray:#666;
+    --border:#E3E8EE;
+    --card:#FFFFFF;
+    --shadow:0 10px 30px rgba(0,0,0,.08);
+    --radius:18px;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f7fafc;
+    color:var(--text);
+    line-height:1.7;
+}
+
+.container{
+    width:min(1000px,92%);
+    margin:auto;
+}
+
+header{
+    background:linear-gradient(135deg,#0077B6,#3AA7DA);
+    color:white;
+    padding:70px 0 55px;
+}
+
+.hero{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    text-align:center;
+}
+
+.photo{
+    width:170px;
+    height:170px;
+    border-radius:50%;
+    border:5px solid rgba(255,255,255,.25);
+    overflow:hidden;
+    background:rgba(255,255,255,.15);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    margin-bottom:24px;
+    backdrop-filter:blur(8px);
+}
+
+.photo img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:block;
+}
+
+.placeholder{
+    font-size:.95rem;
+    opacity:.8;
+    text-align:center;
+    padding:20px;
+}
+
+h1{
+    font-size:2.3rem;
+    margin-bottom:10px;
+}
+
+.tagline{
+    font-size:1.1rem;
+    opacity:.95;
+    max-width:650px;
+}
+
+section{
+    padding:55px 0;
+}
+
+.card{
+    background:white;
+    border-radius:var(--radius);
+    box-shadow:var(--shadow);
+    padding:32px;
+    margin-bottom:28px;
+}
+
+h2{
+    color:var(--primary);
+    margin-bottom:18px;
+    font-size:1.6rem;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+    gap:18px;
+}
+
+.skill{
+    background:var(--light);
+    border-left:5px solid var(--primary);
+    padding:16px;
+    border-radius:12px;
+    font-weight:600;
+}
+
+.badges{
+    display:flex;
+    flex-wrap:wrap;
+    gap:12px;
+    margin-top:15px;
+}
+
+.badge{
+    background:#EAF7FD;
+    color:var(--primary-dark);
+    padding:10px 15px;
+    border-radius:999px;
+    font-weight:600;
+    font-size:.92rem;
+}
+
+.timeline{
+    display:grid;
+    gap:16px;
+    margin-top:20px;
+}
+
+.item{
+    padding:18px;
+    border-left:4px solid var(--primary);
+    background:#FAFCFE;
+    border-radius:12px;
+}
+
+.contact{
+    text-align:center;
+}
+
+.contact a{
+    color:var(--primary);
+    text-decoration:none;
+    font-weight:700;
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    color:#666;
+    font-size:.9rem;
+}
+
+@media(max-width:700px){
+
+    h1{
+        font-size:1.9rem;
+    }
+
+    .tagline{
+        font-size:1rem;
+    }
+
+    .card{
+        padding:24px;
+    }
+
+    .photo{
+        width:145px;
+        height:145px;
+    }
+
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="container hero">
+
+<div class="photo">
+<img src="photo.jpg"
+     alt="Profile Photo"
+     onerror="this.style.display='none'; this.parentNode.innerHTML='<div class=&quot;placeholder&quot;>Profile Photo<br>photo.jpg</div>';">
+</div>
+
+<h1>Kewei (Jacob) Zhang</h1>
+
+<p class="tagline">
+Aspiring student • Varsity Soccer Player • Varsity Track &amp; Field Athlete
+</p>
+
+</div>
+</header>
+
+<main class="container">
+
+<section>
+
+<div class="card">
+
+<h2>About Me</h2>
+
+<p>
+I am an international high school student in the Class of 2028 at <strong>The Governor's Academy</strong>. 
+Outside the classroom, I am passionate about soccer, a sport that has taught me discipline, resilience, and teamwork from an early age. I am also an active member of my school's Business Club, where I enjoy collaborating with teammates on projects and exploring the world of business and economics.
+</p>
+
+<br>
+
+<p>
+This year, I joined the track and field team and earned varsity letters in both the indoor and outdoor seasons. Whether competing on the field, contributing in the classroom, or participating in student organizations, I strive to challenge myself, learn continuously, and make a positive impact on every team I join.
+</p>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="grid">
+
+<div class="card">
+<h2>Skills</h2>
+
+<div class="skill">Microsoft Excel</div><br>
+<div class="skill">Google Docs</div><br>
+<div class="skill">Google Sheets</div><br>
+<div class="skill">Google Slides</div><br>
+<div class="skill">Microsoft Word</div>
+
+</div>
+
+<div class="card">
+
+<h2>Languages</h2>
+
+<div class="badges">
+<div class="badge">Chinese</div>
+<div class="badge">English</div>
+<div class="badge">German</div>
+<div class="badge">French</div>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="card">
+
+<h2>Personal Statement</h2>
+
+<p>
+I enjoy combining analytical thinking with collaboration to solve problems and communicate ideas effectively. Through daily use of tools such as Microsoft Excel, Google Sheets, Google Docs, and Google Slides, I have developed strong organizational and presentation skills that help me work efficiently both independently and in teams. Whether preparing reports, organizing information, or presenting ideas, I value accuracy, creativity, and continuous improvement. I believe that technology is most valuable when it helps people make better decisions and work together more effectively.
+</p>
+
+<br>
+
+<p>
+Growing up across multiple countries has shaped my perspective and strengthened my adaptability. After beginning boarding school at the age of twelve, I spent four years studying in Switzerland before continuing my education in the United States. Living in Shanghai, Switzerland, and now the U.S. has exposed me to different cultures, languages, and ways of thinking. These experiences have made me more independent, open-minded, and comfortable working with people from diverse backgrounds. Alongside academics, my commitment to varsity soccer, varsity track and field, and the Business Club reflects my belief that leadership, perseverance, and teamwork are developed through meaningful experiences both inside and outside the classroom.
+</p>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="card">
+
+<h2>Activities &amp; Background</h2>
+
+<div class="timeline">
+
+<div class="item">
+<strong>Shanghai, China</strong><br>
+Born and raised in Shanghai, where I developed my early academic foundation and love for soccer.
+</div>
+
+<div class="item">
+<strong>Boarding School Journey</strong><br>
+Started boarding school at the age of 12, building independence, responsibility, and resilience from a young age.
+</div>
+
+<div class="item">
+<strong>Switzerland</strong><br>
+Spent four years studying in Switzerland, gaining international experience and expanding my cultural perspective.
+</div>
+
+<div class="item">
+<strong>United States</strong><br>
+Currently studying at The Governor's Academy. Active in the Business Club, varsity soccer, and varsity indoor &amp; outdoor track and field.
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="card contact">
+
+<h2>Contact</h2>
+
+<p>
+📧
+<a href="mailto:keweizhang127@gmail.com">
+keweizhang127@gmail.com
+</a>
+</p>
+
+</div>
+
+</section>
+
+</main>
+
+<footer>
+© <span id="year"></span> Kewei (Jacob) Zhang
+</footer>
+
+<script>
+document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
